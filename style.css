@@ -1,0 +1,321 @@
+/* --- Global Styles & Animasi --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+    /* -- TAMBAHKAN KODE INI -- */
+    background-image: url('gambar/latar.png'); /* <-- Ganti 'background.jpg' dengan nama file foto Anda */
+    background-size: cover;          /* Membuat foto menutupi seluruh layar */
+    background-position: center;     /* Menengahkan foto */
+    background-attachment: fixed;    /* Membuat foto tidak ikut scroll */
+    /* -- AKHIR KODE TAMBAHAN -- */
+    
+    color: #333;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Efek hover sederhana untuk tombol baru */
+button:hover {
+    scale: 1.05; /* Sedikit membesar saat disentuh */
+    opacity: 0.9;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleUp {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    /* Latar belakang putih transparan agar kotak-kotak tetap terlihat */
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Header & Navigasi --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.logo img {
+    height: 45px;
+    margin-right: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    padding: 10px 20px;
+    margin-left: 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background: #f4f4f4;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.15);
+}
+
+nav a.active {
+    background-color: #f0f0f0;
+    border-bottom: 3px solid #f0a000; /* Warna kuning agar serasi */
+}
+
+/* --- Halaman Home (index.html) --- */
+.home-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 400px;
+}
+
+.welcome-text h1 {
+    font-size: 2.5em;
+    color: #444;
+}
+
+.welcome-text p {
+    font-size: 2.0em;
+    color: #666;
+}
+
+.welcome-image img {
+    height: auto;
+    width: 400px;
+    animation: pulse 3s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* --- Halaman Validasi (machine.html) --- */
+.validator-box {
+    text-align: center;
+}
+
+.validator-box h1 {
+    font-size: 2.2em;
+    margin-top: 0;
+}
+.validator-box h2 {
+    font-size: 1.8em;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"] {
+    width: 95%;
+    padding: 12px 15px;
+    font-size: 1.1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #f0a000;
+    box-shadow: 0 0 5px rgba(240, 160, 0, 0.5);
+    outline: none;
+}
+
+.checkbox-container {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkbox-container input {
+    margin-right: 10px;
+}
+
+button {
+    width: 40%;
+    padding: 12px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 5px;
+    transition: all 0.3s ease;
+}
+
+#validate-btn {
+    background-color: #4a90e2; /* Biru */
+    color: white;
+}
+
+#validate-btn:hover {
+    background-color: #3a7bc8;
+}
+
+#reset-btn {
+    background-color: #d9534f; /* Merah */
+    color: white;
+}
+
+#reset-btn:hover {
+    background-color: #c9302c;
+}
+
+#result-message {
+    margin-top: 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* --- Halaman Others (others.html) --- */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(var(--cols, 5), 1fr);
+    gap: 20px;
+}
+
+.placeholder-item {
+    background: #a9a9a9; /* Abu-abu tua */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.member-item {
+    text-align: center;
+}
+
+.member-icon {
+    width: 100px;
+    height: 100px;
+    /*background-image: url('gambar/ikon.png'); */
+    border-radius: 50%;
+    margin: 0 auto 10px auto;
+    /* Anda bisa ganti dengan <img> jika punya ikonnya */
+}
+
+.member-item p {
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* --- Styling Baru untuk Langkah-langkah --- */
+#steps-container {
+    margin-top: 25px;
+    text-align: left;
+    display: none; /* Sembunyikan secara default, ditampilkan oleh JavaScript */
+}
+
+#steps-container h3 {
+    font-size: 1.2em;
+    color: #444;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+#steps-output {
+    background-color: #f8f8f8;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: 15px;
+    /* Font monospace agar rapi seperti konsol */
+    font-family: 'Courier New', Courier, monospace; 
+    font-size: 0.95em;
+    max-height: 300px; /* Batas tinggi agar tidak terlalu panjang */
+    overflow-y: auto;  /* Tambahkan scrollbar jika log-nya panjang */
+    line-height: 1.5;
+    white-space: pre-wrap; /* Agar teks bisa pindah baris jika perlu */
+}
+
+/* Kontainer utama yang menampung bendera dan teks */
+.result-container-flex {
+    display: flex;
+    align-items: center;     /* Sejajar tengah secara vertikal */
+    justify-content: center; /* Blok ini tetap di tengah halaman */
+    margin-top: 15px;
+    text-align: left;        /* Teks di dalamnya rata kiri */
+    /* Tambahkan ini agar semua bendera dan teks berada dalam satu baris besar */
+    flex-wrap: nowrap; 
+}
+
+/* Bendera (di sebelah kiri) */
+.country-flag-large {
+    width: 80px;  /* Ukuran bendera lebih besar */
+    height: auto;
+    margin-right: 15px; /* Jarak dari teks */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex-shrink: 0; /* Mencegah bendera menyusut */
+    /* Tambahkan margin kanan pada semua bendera kecuali yang terakhir dalam grupnya */
+    margin-left: 5px; /* Sedikit jarak antar bendera jika ada lebih dari satu */
+    margin-right: 5px; /* Sedikit jarak antar bendera jika ada lebih dari satu */
+}
+
+/* Blok untuk dua baris teks */
+.result-text-block {
+    display: flex;
+    flex-direction: column; /* Susun teks ke bawah */
+    justify-content: center;
+    margin-left: 10px; /* Jarak dari grup bendera */
+}
+
+/* Styling untuk tiap baris teks di dalam blok */
+.result-text-block span {
+    display: block; 
+    line-height: 1.5; /* Memberi jarak antar baris */
+}

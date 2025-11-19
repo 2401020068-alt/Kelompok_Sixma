@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validasi - Mesin Turing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="gambar/LOGO UMRAH.png" alt="Logo UMRAH">
+            <span>UNIVERSITAS MARITIM<br>RAJA ALI HAJI</span>
+        </div>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="machine.html" class="active">MACHINE LEARNING</a>
+            <a href="others.html">OTHERS</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container validator-box">
+            <h1>Mesin Turing :</h1>
+            <h2>Validasi Nomor Telepon Internasional</h2>
+
+            <div class="form-group">
+                <label for="phone-input">Masukkan Nomor Telepon (contoh : +62 123456789) :</label>
+                <input type="text" id="phone-input" placeholder="+62 123456789">
+            </div>
+
+            <div class="form-group checkbox-container">
+                <input type="checkbox" id="verbose-check">
+                <label for="verbose-check">Tampilkan langkah-langkah (verbose)</label>
+            </div>
+            
+            <button id="validate-btn" >VALIDASI</button>
+            <button id="reset-btn">RESET</button>
+
+            <div id="steps-container">
+                <h3>Langkah-langkah Eksekusi (Verbose):</h3>
+                <pre id="steps-output"></pre>
+            </div>
+            <div id="result-message">
+                </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
