@@ -319,3 +319,103 @@ button {
     display: block; 
     line-height: 1.5; /* Memberi jarak antar baris */
 }
+
+@media (max-width: 768px) {
+    /* Menyesuaikan Container Utama */
+    .container {
+        margin: 20px 10px; /* Kurangi margin horizontal */
+        padding: 20px;     /* Kurangi padding */
+    }
+
+    /* Penyesuaian Header dan Navigasi */
+    header {
+        flex-direction: column; /* Ubah tata letak menjadi vertikal */
+        padding: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .logo {
+        margin-bottom: 15px; /* Tambah jarak antara logo dan navigasi */
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap; /* Izinkan link untuk pindah baris */
+        justify-content: center;
+        width: 100%; /* Lebarkan navigasi penuh */
+    }
+
+    nav a {
+        margin: 5px; /* Atur ulang margin untuk item navigasi */
+        padding: 8px 15px;
+        font-size: 0.9em;
+        flex-grow: 1; /* Biarkan tombol navigasi mengisi ruang yang tersedia */
+        text-align: center;
+        margin-left: 0; /* Hapus margin-left yang bertumpuk */
+    }
+    
+    /* Penyesuaian Halaman Home */
+    .home-content {
+        flex-direction: column; /* Ubah tata letak menjadi vertikal */
+        text-align: center;
+        min-height: auto;
+    }
+
+    .welcome-text h1 {
+        font-size: 2em;
+    }
+    
+    .welcome-text p {
+        font-size: 1.2em; /* Kurangi ukuran teks */
+        margin-bottom: 20px;
+    }
+
+    .welcome-image img {
+        width: 80%; /* Perkecil gambar */
+        max-width: 300px;
+    }
+    
+    /* Penyesuaian Halaman Validasi */
+    .validator-box h1 {
+        font-size: 1.8em;
+    }
+    .validator-box h2 {
+        font-size: 1.3em;
+        margin-bottom: 20px;
+    }
+
+    /* Tombol Validasi dan Reset */
+    button {
+        width: 48%; /* Atur lebar menjadi hampir setengah */
+        margin: 5px 1%; /* Kurangi margin */
+        padding: 10px;
+        font-size: 1em;
+    }
+    
+    /* Penyesuaian Hasil (untuk flex) */
+    .result-container-flex {
+        flex-direction: column; /* Ubah tata letak hasil menjadi vertikal */
+        align-items: center;
+    }
+
+    .result-text-block {
+        margin-left: 0; /* Hapus margin yang tidak perlu */
+        text-align: center; /* Rata tengah teks hasil */
+    }
+
+    .country-flag-large {
+        width: 60px; /* Perkecil bendera */
+        margin: 5px; /* Atur jarak antar bendera */
+    }
+    
+    /* Penyesuaian Halaman Others (Anggota Kelompok) */
+    .grid-container {
+        /* Ubah tata letak menjadi 2 kolom di HP */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px;
+    }
+    
+    .member-item p {
+        font-size: 0.9em; /* Perkecil teks anggota */
+    }
+}
